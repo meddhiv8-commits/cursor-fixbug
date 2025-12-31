@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Products Showcase</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="animated-bg"></div>
+
+    <nav class="navbar fade-in">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">TechStore</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#products" class="nav-link">Products</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Toggle theme"
+        >
+          <span class="theme-icon">🌙</span>
+        </button>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home">
+      <h1 class="fade-in">Tech Products Showcase</h1>
+      <p class="header-subtitle fade-in">
+        Discover the latest in technology innovation
+      </p>
+    </header>
+
+    <section id="products" class="products-section">
+      <div class="section-header fade-in">
+        <h2>Featured Products</h2>
+        <p class="section-description">
+          Explore our premium collection of cutting-edge technology products
+          designed for professionals and enthusiasts alike.
+        </p>
+      </div>
+      <div class="cards-container">
+        <div
+          class="card fade-in"
+          style="animation-delay: 0.1s"
+          data-product="laptop"
+        >
+          <div class="card-icon">💻</div>
+          <h2>Laptop Pro X1</h2>
+          <p class="card-description">
+            High-performance laptop with Intel i9 processor, 32GB RAM, and 1TB
+            SSD. Perfect for developers and creative professionals.
+          </p>
+          <div class="card-features">
+            <span class="feature-tag">16" Display</span>
+            <span class="feature-tag">RTX 4080</span>
+            <span class="feature-tag">4K Ready</span>
+          </div>
+          <div class="card-price">$2,499</div>
+          <button class="card-button" onclick="showProductDetails('laptop')">
+            Learn More
+          </button>
+        </div>
+
+        <div
+          class="card fade-in"
+          style="animation-delay: 0.2s"
+          data-product="smartphone"
+        >
+          <div class="card-icon">📱</div>
+          <h2>SmartPhone Ultra</h2>
+          <p class="card-description">
+            Flagship smartphone with 200MP camera, 120Hz AMOLED display, and
+            5000mAh battery. Capture life in stunning detail.
+          </p>
+          <div class="card-features">
+            <span class="feature-tag">5G Ready</span>
+            <span class="feature-tag">8K Video</span>
+            <span class="feature-tag">Wireless Charging</span>
+          </div>
+          <div class="card-price">$999</div>
+          <button
+            class="card-button"
+            onclick="showProductDetails('smartphone')"
+          >
+            Learn More
+          </button>
+        </div>
+
+        <div
+          class="card fade-in"
+          style="animation-delay: 0.3s"
+          data-product="headphones"
+        >
+          <div class="card-icon">🎧</div>
+          <h2>Audio Pro Max</h2>
+          <p class="card-description">
+            Premium wireless headphones with active noise cancellation, 30-hour
+            battery life, and studio-quality sound.
+          </p>
+          <div class="card-features">
+            <span class="feature-tag">ANC</span>
+            <span class="feature-tag">Hi-Fi Audio</span>
+            <span class="feature-tag">Bluetooth 5.3</span>
+          </div>
+          <div class="card-price">$349</div>
+          <button
+            class="card-button"
+            onclick="showProductDetails('headphones')"
+          >
+            Learn More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="section-header fade-in">
+        <h2>About Us</h2>
+        <p class="section-description">
+          We are a leading technology retailer committed to bringing you the
+          latest innovations in computing, mobile devices, and audio equipment.
+          Our mission is to provide premium products that enhance your digital
+          lifestyle.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="section-header fade-in">
+        <h2>Contact Us</h2>
+        <p class="section-description">
+          Have questions? Get in touch with our team for product inquiries,
+          support, or partnerships.
+        </p>
+      </div>
+    </section>
+
+    <!-- Product Details Modal -->
+    <div id="product-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
